@@ -54,6 +54,10 @@ pyinstaller --onefile --console --name lanzou_brute src/lanzou_brute.py
 pyinstaller --onefile --console --name lanzou_rot  src/lanzou_rot.py
 ```
 
+## 联系
+
+有问题加 QQ：**2114003705**
+
 ## 其他网盘
 
 见 [NETDISK_PROBE.md](NETDISK_PROBE.md)：夸克、百度、123 云盘、阿里云盘的校验接口都能直接判对错；天翼云盘 4 次错码后锁死分享；迅雷云盘接口需要设备参数，未完成。
